@@ -10,10 +10,17 @@
     "test": "jest"
   },
   "dependencies": {
-    "react": "19.1.1",
-    "react-native": "0.82.1",
+    "@gluestack-ui/core": "^3.0.12",
+    "@gluestack-ui/utils": "^3.0.12",
+    "@gluestack/ui-next-adapter": "^3.0.3",
     "@react-native/new-app-screen": "0.82.1",
-    "react-native-safe-area-context": "^5.5.2"
+    "react": "19.1.1",
+    "react-dom": "^19.2.0",
+    "react-native": "0.82.1",
+    "react-native-safe-area-context": "^5.5.2",
+    "react-native-svg": "^15.15.0",
+    "react-native-web": "^0.21.2",
+    "react-native-worklets": "0.6.1"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
